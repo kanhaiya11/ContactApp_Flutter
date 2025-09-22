@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Johnson",
+    "phone": "+91 9876543210",
+    "lastCall": "2025-09-10T14:30:00.000Z",
+    "lastCallType": "incoming",
+    "lastCallDuration": 120,
+    "isFavourite": true,
+    "isBlocked": false
+  },
+  {
+    "id": "2",
+    "name": "Rohit Sharma",
+    "phone": "+91 9123456780",
+    "lastCall": "2025-09-11T09:15:00.000Z",
+    "lastCallType": "outgoing",
+    "lastCallDuration": 45,
+    "isFavourite": false,
+    "isBlocked": false
+  },
+  {
+    "id": "3",
+    "name": "Emma Wilson",
+    "phone": "+1 2025550183",
+    "lastCall": "2025-09-12T07:45:00.000Z",
+    "lastCallType": "missed",
+    "lastCallDuration": 0,
+    "isFavourite": false,
+    "isBlocked": false
+  },
+  {
+    "id": "4",
+    "name": "Aarav Mehta",
+    "phone": "+91 9812345671",
+    "lastCall": "2025-09-13T18:20:00.000Z",
+    "lastCallType": "incoming",
+    "lastCallDuration": 300,
+    "isFavourite": true,
+    "isBlocked": false
+  },
+  {
+    "id": "5",
+    "name": "Sophia Brown",
+    "phone": "+44 7700901234",
+    "lastCall": "2025-09-14T12:00:00.000Z",
+    "lastCallType": "outgoing",
+    "lastCallDuration": 80,
+    "isFavourite": false,
+    "isBlocked": true
+  },
+  {
+    "id": "6",
+    "name": "Kabir Singh",
+    "phone": "+91 9001234567",
+    "lastCall": "2025-09-15T08:45:00.000Z",
+    "lastCallType": "incoming",
+    "lastCallDuration": 200,
+    "isFavourite": true,
+    "isBlocked": false
+  },
+  {
+    "id": "7",
+    "name": "Olivia Martinez",
+    "phone": "+1 3035550147",
+    "lastCall": "2025-09-16T16:10:00.000Z",
+    "lastCallType": "missed",
+    "lastCallDuration": 0,
+    "isFavourite": false,
+    "isBlocked": false
+  },
+  {
+    "id": "8",
+    "name": "Arjun Nair",
+    "phone": "+91 9823412345",
+    "lastCall": "2025-09-13T11:20:00.000Z",
+    "lastCallType": "incoming",
+    "lastCallDuration": 150,
+    "isFavourite": true,
+    "isBlocked": false
+  },
+  {
+    "id": "9",
+    "name": "Mia Clark",
+    "phone": "+61 412345678",
+    "lastCall": "2025-09-12T09:50:00.000Z",
+    "lastCallType": "outgoing",
+    "lastCallDuration": 65,
+    "isFavourite": false,
+    "isBlocked": false
+  },
+  {
+    "id": "10",
+    "name": "Harsh Verma",
+    "phone": "+91 9934567890",
+    "lastCall": "2025-09-11T20:05:00.000Z",
+    "lastCallType": "missed",
+    "lastCallDuration": 0,
+    "isFavourite": false,
+    "isBlocked": true
+  },
+  {
+    "id": "50",
+    "name": "Simran Kaur",
+    "phone": "+91 9812234567",
+    "lastCall": "2025-09-15T14:30:00.000Z",
+    "lastCallType": "incoming",
+    "lastCallDuration": 180,
+    "isFavourite": true,
+    "isBlocked": false
+  }
+]
